@@ -143,9 +143,9 @@ IoT-based intelligent street lighting system that adjusts brightness based on re
 
 ## 🤝 Let's Connect
 
-📧 Email: your-email@example.com
+📧 Email: nihalalapaty@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/your-profile
+💼 LinkedIn: www.linkedin.com/in/nihal-alapati
 
 🌐 Portfolio: Coming Soon
 
